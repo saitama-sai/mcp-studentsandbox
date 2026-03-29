@@ -1,0 +1,19 @@
+Running: git status
+STDOUT: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   run_git.py
+	new file:   test_echo.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   run_git.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	git_output.txt
+
+

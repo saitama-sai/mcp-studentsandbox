@@ -1,0 +1,31 @@
+Running: git log -n 5
+STDOUT:
+commit 30b77a131d05bca4c0ba2beda1d06943432e36e5
+Author: YigitDgn <ydogan9889@gmail.com>
+Date:   Sun Mar 29 12:28:30 2026 +0300
+
+    added README.md for mystery_module.py
+
+commit deaa56a4b59c4508bb7d292ccb3eea06878d8ab1
+Author: YigitDgn <ydogan9889@gmail.com>
+Date:   Sun Mar 29 12:25:27 2026 +0300
+
+    fix calc and secrets
+
+commit f92ad6c65ff4f8d1fc479bdeb10124b2da1917d5
+Author: YigitDgn <ydogan9889@gmail.com>
+Date:   Sun Mar 29 12:21:45 2026 +0300
+
+    spagetti logic code cleaned and moduled
+
+commit f126c01b89ca7ab2111c5a876d0cd3fcca8b4e82
+Author: YigitDgn <ydogan9889@gmail.com>
+Date:   Sun Mar 29 12:13:46 2026 +0300
+
+    Initial Sandbox Setup
+
+Running: git remote -v
+STDOUT:
+origin	https://github.com/saitama-sai/mcp-studentsandbox (fetch)
+origin	https://github.com/saitama-sai/mcp-studentsandbox (push)
+
